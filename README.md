@@ -1,4 +1,3 @@
-# AKSHASVIRS-
 # AKSHASVIRS
 
 **Beyond a Lifetime. Beyond a Name.**
